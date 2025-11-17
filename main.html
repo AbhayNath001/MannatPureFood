@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mannat Pure Food — Premium Laddus</title>
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">MP</div>
+        <div>
+          <h1>Mannat Pure Food</h1>
+          <div class="muted">Handmade laddus · Traditional recipes</div>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <a href="#products" class="header">Products</a>
+        <a href="#about" class="header">About</a>
+        <a href="#contact" class="header">Contact</a>
+        <a class="cta" href="tel:+917797775301">Call: +91 779 7775 301</a>
+      </nav>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <span class="price-badge">Premium · Freshly made</span>
+          <h2 id="hero-title">Cholar Daler Laddu — Soft, aromatic, and handcrafted</h2>
+          <p>Experience authentic flavours made from pure ingredients. Small-batch preparation ensures consistent taste and quality.</p>
+          <div style="display:flex;gap:12px;margin-top:12px">
+            <a class="ctas" href="#products">Shop Now</a>
+            <a class="ghost" href="#about">Learn More</a>
+          </div>
+
+          <div class="carousel" aria-hidden="true">
+            <div class="carousel-track">
+              <img src="bg1.jpg" alt="Motichur Laddu">
+              <img src="bg2.jpg" alt="Besan Laddu">
+              <img src="bg3.jpg" alt="Elichi Laddu">
+              <img src="bg1.jpg" alt="Motichur Laddu">
+              <img src="bg2.jpg" alt="Besan Laddu">
+              <img src="bg3.jpg" alt="Elichi Laddu">
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-hero-img" role="img" aria-label="Selection of laddus">
+          <img src="bg3.jpg" alt="Selection of laddus on plate">
+        </div>
+      </section>
+
+      <section id="products">
+        <h2 style="margin:18px 0 8px">Our Specialties</h2>
+        <div class="products">
+          <article class="card">
+            <img src="bg1.jpg" alt="Motichur Laddu">
+            <h3>Motichur Laddu</h3>
+            <p class="muted">Fine boondi and fragrant saffron notes.</p>
+            <div class="buy">
+              <div class="price">₹70 / 370g</div>
+              <a class="ghost" href="#contact">Order</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="bg2.jpg" alt="Pure Besan Laddu">
+            <h3>Pure Besan Laddu</h3>
+            <p class="muted">Rich roasted gram flour with clarified butter.</p>
+            <div class="buy">
+              <div class="price">₹60 / 380g</div>
+              <a class="ghost" href="#contact">Order</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="bg3.jpg" alt="Elichi Laddu">
+            <h3>Elichi Laddu</h3>
+            <p class="muted">Cardamom-infused laddus for a delicate finish.</p>
+            <div class="buy">
+              <div class="price">₹75 / 360g</div>
+              <a class="ghost" href="#contact">Order</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="bg1.jpg" alt="Lal Laddu">
+            <h3>Lal Laddu</h3>
+            <p class="muted">Traditional recipe with a crimson hue.</p>
+            <div class="buy">
+              <div class="price">₹50 / 420g</div>
+              <a class="ghost" href="#contact">Order</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" style="margin-top:22px">
+        <h2>About Mannat</h2>
+        <p class="muted">Small-batch confectionery focusing on authentic ingredients.</p>
+      </section>
+
+    </main>
+
+    <footer id="contact">
+      <div>
+        <strong>Contact</strong>
+        <div class="contact">Phone: +91 779 7775 301<br>Email: mannat0606060@gmail.com <br> Instagram: mannat06660 <br> Twitter: @MANNAT209677541</div>
+      </div>
+      <div class="muted">© Mannat Pure Food — All rights reserved</div>
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.querySelector('.menu-toggle');
+    btn?.addEventListener('click', ()=>{
+      const nav = document.querySelector('nav');
+      const open = nav.style.display === 'flex';
+      nav.style.display = open ? 'none' : 'flex';
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+  </script>
+</body>
+</html>
